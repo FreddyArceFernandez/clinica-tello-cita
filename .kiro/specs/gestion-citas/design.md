@@ -11,7 +11,6 @@
 | Flask | 3.1.3 | Framework web |
 | Flask-SQLAlchemy | 3.1.1 | ORM |
 | Flask-Migrate | 4.1.0 | Migraciones de base de datos |
-| bcrypt | ≥ 4.1 | Hash de contraseñas |
 | PostgreSQL | — | Base de datos en producción |
 | SQLite | — | Base de datos en desarrollo y pruebas |
 | pytest | — | Framework de pruebas |
@@ -39,10 +38,12 @@ modelos SQLAlchemy:
   elimina, se marca como cancelada).
 - Reprogramar aplica las mismas validaciones de disponibilidad que agendar.
 
-## Autenticación / roles (simplificado para el módulo)
-- Contraseñas de usuarios (`recepcion`, `doctor`) hasheadas con bcrypt.
-- Autorización simple por rol a nivel de endpoint (sin librería externa,
-  dado el enfoque de desarrollo rápido).
+## Fuera de alcance de este módulo
+- Autenticación y autorización de usuarios (`recepcion`, `doctor`): en
+  Clínica Tello Core real se resuelven con Laravel + Spatie a nivel de
+  toda la aplicación. Este módulo simulado no reimplementa login ni
+  roles; el campo `creado_por` en `Cita` solo registra el nombre de
+  quien agenda, sin validar sesión ni permisos.
 
 ## Decisiones pendientes para Etapa 2
 - Diagrama de arquitectura (capas: rutas/blueprints, servicios, modelos).

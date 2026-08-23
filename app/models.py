@@ -1,4 +1,4 @@
-from datetime import datetime, date, time
+from datetime import datetime, date, time, timezone
 
 from app.extensions import db
 
@@ -41,7 +41,7 @@ class Cita(db.Model):
     hora_fin = db.Column(db.Time, nullable=False)
     estado = db.Column(db.String(20), nullable=False, default=EstadoCita.CONFIRMADA)
     creado_por = db.Column(db.String(120), nullable=False)
-    creado_en = db.Column(db.DateTime, default=datetime.utcnow)
+    creado_en = db.Column(db.DateTime, default=lambda: datetime.now(timezone.utc))
 
     doctor = db.relationship("Doctor", back_populates="citas")
     paciente = db.relationship("Paciente", back_populates="citas")

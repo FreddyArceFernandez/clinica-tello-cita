@@ -25,9 +25,11 @@ Se requiere un módulo dentro de Clínica Tello Core que permita:
 
 ## Alcance de la simulación
 Esta tarea académica se enfoca en el backend del módulo (modelos, reglas de
-negocio, API/controladores en Laravel) y sus pruebas automatizadas,
-integrándose al proyecto existente (roles vía Spatie: recepción y doctor
-como actores principales).
+negocio y API REST) y sus pruebas automatizadas. Se implementa como una API
+Python/Flask independiente que simula el módulo nuevo dentro de Clínica
+Tello Core (ver justificación de stack en el README); la integración real
+con el monolito Laravel y sus roles vía Spatie queda fuera de alcance de
+esta simulación.
 
 ## Usuarios objetivo
 - Personal de recepción (agenda, reprograma y cancela citas).
