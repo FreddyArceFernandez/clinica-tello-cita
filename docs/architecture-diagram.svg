@@ -1,0 +1,57 @@
+<svg viewBox="0 0 980 320" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="980" height="320" fill="#ffffff"/>
+
+  <!-- Cliente -->
+  <rect x="20" y="120" width="150" height="80" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="95" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#312e81">Cliente</text>
+  <text x="95" y="168" text-anchor="middle" font-size="11" fill="#312e81">React + Inertia</text>
+  <text x="95" y="184" text-anchor="middle" font-size="11" fill="#312e81">(Clinica Tello Core)</text>
+
+  <!-- Rutas -->
+  <rect x="220" y="120" width="150" height="80" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="295" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#065f46">Rutas HTTP</text>
+  <text x="295" y="168" text-anchor="middle" font-size="11" fill="#065f46">app/routes/citas.py</text>
+  <text x="295" y="184" text-anchor="middle" font-size="11" fill="#065f46">Blueprint /api/citas</text>
+
+  <!-- Servicio -->
+  <rect x="420" y="120" width="160" height="80" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="500" y="145" text-anchor="middle" font-size="13" font-weight="bold" fill="#9a3412">Servicio de citas</text>
+  <text x="500" y="163" text-anchor="middle" font-size="11" fill="#9a3412">citas_service.py</text>
+  <text x="500" y="179" text-anchor="middle" font-size="11" fill="#9a3412">reglas de negocio</text>
+  <text x="500" y="193" text-anchor="middle" font-size="10" fill="#9a3412">(sin dependencia de Flask)</text>
+
+  <!-- Modelos -->
+  <rect x="640" y="120" width="150" height="80" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="715" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#991b1b">Modelos</text>
+  <text x="715" y="168" text-anchor="middle" font-size="11" fill="#991b1b">models.py (SQLAlchemy)</text>
+  <text x="715" y="184" text-anchor="middle" font-size="11" fill="#991b1b">Doctor, Paciente, Cita</text>
+
+  <!-- Base de datos -->
+  <rect x="840" y="120" width="120" height="80" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="900" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#4c1d95">Base de datos</text>
+  <text x="900" y="168" text-anchor="middle" font-size="11" fill="#4c1d95">SQLite (dev/test)</text>
+  <text x="900" y="184" text-anchor="middle" font-size="11" fill="#4c1d95">PostgreSQL (prod)</text>
+
+  <!-- Arrows forward -->
+  <line x1="170" y1="150" x2="218" y2="150" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="370" y1="150" x2="418" y2="150" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="580" y1="150" x2="638" y2="150" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="790" y1="150" x2="838" y2="150" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Response arrow back -->
+  <line x1="838" y1="230" x2="172" y2="230" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+  <text x="500" y="222" text-anchor="middle" font-size="11" fill="#64748b">Respuesta: Cita serializada o ReglaDeNegocioError -&gt; codigo HTTP (201/200/404/409)</text>
+
+  <!-- Title -->
+  <text x="490" y="40" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Arquitectura — Modulo de Gestion de Citas Medicas</text>
+  <text x="490" y="62" text-anchor="middle" font-size="12" fill="#475569">API Flask independiente, arquitectura en capas (rutas -&gt; servicio -&gt; modelos -&gt; DB)</text>
+
+  <!-- Config note -->
+  <text x="490" y="270" text-anchor="middle" font-size="11" fill="#64748b">app/__init__.py (app factory) ensambla las capas; config.py define entorno segun DevelopmentConfig / TestingConfig / ProductionConfig</text>
+</svg>
