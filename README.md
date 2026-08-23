@@ -125,6 +125,10 @@ capa del sistema:
 4. `feature/tests` — pruebas unitarias/integración + documentación de
    arquitectura y testing.
 5. `feature/docs-diagram` — diagrama de arquitectura versionado.
+6. `feature/readme` — README final del proyecto.
+7. `fix/pulido-pre-entrega` — corrección de inconsistencias detectadas
+   en la revisión final (dependencia sin usar, deprecation warning,
+   documentación desalineada con el código).
 
 Cada rama se integró a `main` con `git merge --no-ff`, dejando en el
 historial un commit de merge equivalente a un pull request, con la capa
