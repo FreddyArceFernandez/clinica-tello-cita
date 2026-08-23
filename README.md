@@ -65,7 +65,6 @@ Cliente (React/Inertia) → Rutas HTTP (Flask blueprint) → Servicio de citas �
 | Flask | 3.1.3 | Framework web |
 | Flask-SQLAlchemy | 3.1.1 | ORM |
 | Flask-Migrate | 4.1.0 | Migraciones |
-| bcrypt | ≥4.1 | Hash de contraseñas |
 | PostgreSQL | — | Base de datos en producción |
 | SQLite | — | Base de datos en desarrollo y pruebas |
 | pytest | — | Pruebas |
