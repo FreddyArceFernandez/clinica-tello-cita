@@ -27,4 +27,4 @@ Esta separación en capas permite:
 
 ## Diagrama de arquitectura
 
-Ver el diagrama adjunto: cliente → rutas HTTP → servicio de citas → modelos → base de datos, todo dentro del módulo Flask.
+Ver [`architecture-diagram.svg`](./architecture-diagram.svg): cliente → rutas HTTP → servicio de citas → modelos → base de datos, todo dentro del módulo Flask, con el flujo de respuesta (objeto `Cita` o `ReglaDeNegocioError` traducido a código HTTP) representado en sentido inverso.
